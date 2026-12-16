@@ -1,0 +1,4 @@
+# One row: the guard installs itself on the tools service.
+- insert:
+    - id: tool-parameters-guard
+      name: '@argszero/dsh-tool-parameters-guard'

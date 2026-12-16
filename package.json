@@ -1,0 +1,52 @@
+{
+  "name": "@argszero/dsh-tool-parameters-guard",
+  "version": "0.1.0",
+  "description": "Rejects a raw tool registration whose parameters is not an object-rooted JSON Schema, before the registry retains it. ctx.tools.register() validates output.schema, timeoutMs and the reserved name but never parameters, so a definition still carrying defineTool()'s flat property map is forwarded to the provider unchanged and every native chat in that profile fails on the request. Answers discussion #15772.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+  },
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/index.d.ts",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/argszero/dsh-tool-parameters-guard.git"
+  },
+  "homepage": "https://github.com/argszero/dsh-tool-parameters-guard#readme",
+  "bugs": {
+    "url": "https://github.com/argszero/dsh-tool-parameters-guard/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "cordis",
+    "plugin",
+    "tools",
+    "json-schema",
+    "registration",
+    "guard"
+  ],
+  "scripts": {
+    "test": "node --test \"test/*.spec.mjs\""
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
