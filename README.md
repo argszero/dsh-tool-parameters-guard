@@ -95,7 +95,7 @@ dsh plugin add github:argszero/dsh-tool-parameters-guard#v0.1.0
 
 ## Behaviour covered
 
-`npm test` runs 23 tests: the report's own reproduction, the non-object shapes,
+`npm test` runs 24 tests: the report's own reproduction, the non-object shapes,
 the empty schema, seven schema shapes shipped tools use (including the ones
 DSH's subset validator rejects), survival of earlier registrations, `warn` mode
 and its bound, identity of the registered object, double mount, dispose,
